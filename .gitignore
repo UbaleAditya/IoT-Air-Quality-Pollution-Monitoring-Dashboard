@@ -1,0 +1,13 @@
+# Local Telematics Databases & PDF Audits
+data/air_quality_history.csv
+reports/*.pdf
+
+# Python Virtual Environments & Caches
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Operating System Temporary Files
+.DS_Store
+Thumbs.db
